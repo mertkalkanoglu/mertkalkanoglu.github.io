@@ -1,0 +1,21 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "6DCKN96MS9.com.kilito.app"
+        ],
+        "components": [
+          {
+            "/": "/kilito/n",
+            "comment": "Kilito shared notes (content stays in the #fragment)"
+          },
+          {
+            "/": "/kilito/n/*",
+            "comment": "Kilito shared notes (content stays in the #fragment)"
+          }
+        ]
+      }
+    ]
+  }
+}
